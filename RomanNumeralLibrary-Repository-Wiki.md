@@ -1,4 +1,8 @@
-Welcome to the RomanNumeralLibrary repository! This library provides functionality to convert between Roman numerals and integers. The repository also includes xUnit tests to ensure the correctness of the library.
+Welcome to the RomanNumeralLibrary repository! 
+
+This library provides functionality to convert between Roman numerals and integers. 
+
+The repository also includes xUnit tests to ensure the correctness of the library.
 
 Table of Contents
 [Introduction](https://chat.openai.com/c/d894422c-5f82-4c04-9a01-64e0317a5443#introduction) 
