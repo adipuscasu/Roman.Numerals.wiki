@@ -1,21 +1,21 @@
 Welcome to the RomanNumeralLibrary repository! This library provides functionality to convert between Roman numerals and integers. The repository also includes xUnit tests to ensure the correctness of the library.
 
 Table of Contents
-[Introduction](https://chat.openai.com/c/d894422c-5f82-4c04-9a01-64e0317a5443#introduction)
-[Usage](https://chat.openai.com/c/d894422c-5f82-4c04-9a01-64e0317a5443#usage)
-[Installation](https://chat.openai.com/c/d894422c-5f82-4c04-9a01-64e0317a5443#installation)
-[Basic Usage](https://chat.openai.com/c/d894422c-5f82-4c04-9a01-64e0317a5443#basic-usage)
-[Class Library](https://chat.openai.com/c/d894422c-5f82-4c04-9a01-64e0317a5443#class-library)
-[RomanNumeralConverter Class](https://chat.openai.com/c/d894422c-5f82-4c04-9a01-64e0317a5443#roman-numeral-converter-class)
-[xUnit Tests](https://chat.openai.com/c/d894422c-5f82-4c04-9a01-64e0317a5443#xunit-tests)
-[Contributing](https://chat.openai.com/c/d894422c-5f82-4c04-9a01-64e0317a5443#contributing)
-[License](https://chat.openai.com/c/d894422c-5f82-4c04-9a01-64e0317a5443#license)
-Introduction
+[Introduction](https://chat.openai.com/c/d894422c-5f82-4c04-9a01-64e0317a5443#introduction) 
+[Usage](https://chat.openai.com/c/d894422c-5f82-4c04-9a01-64e0317a5443#usage) 
+[Installation](https://chat.openai.com/c/d894422c-5f82-4c04-9a01-64e0317a5443#installation) 
+[Basic Usage](https://chat.openai.com/c/d894422c-5f82-4c04-9a01-64e0317a5443#basic-usage) 
+[Class Library](https://chat.openai.com/c/d894422c-5f82-4c04-9a01-64e0317a5443#class-library) 
+[RomanNumeralConverter Class](https://chat.openai.com/c/d894422c-5f82-4c04-9a01-64e0317a5443#roman-numeral-converter-class) 
+[xUnit Tests](https://chat.openai.com/c/d894422c-5f82-4c04-9a01-64e0317a5443#xunit-tests) 
+[Contributing](https://chat.openai.com/c/d894422c-5f82-4c04-9a01-64e0317a5443#contributing) 
+[License](https://chat.openai.com/c/d894422c-5f82-4c04-9a01-64e0317a5443#license) 
+Introduction 
 The RomanNumeralLibrary is a class library that facilitates the conversion between Roman numerals and integers. It also includes a suite of xUnit tests to ensure the correctness of the library.
 
-Usage
+Usage 
 Installation
-To use the library in your project, you can install it via NuGet Package Manager:
+To use the library in your project, you can install it via NuGet Package Manager: 
 
 bash
 Copy code
