@@ -17,12 +17,13 @@ Usage
 Installation
 To use the library in your project, you can install it via NuGet Package Manager: 
 
-bash
-Copy code
-dotnet add package RomanNumeralLibrary
+bash 
+Copy code 
+dotnet add package RomanNumeralLibrary 
 Basic Usage
 csharp
 Copy code
+```
 using RomanNumeralLibrary;
 
 class Program
@@ -35,6 +36,7 @@ class Program
         Console.WriteLine($"{number} in Roman numerals is: {romanNumeral}");
     }
 }
+```
 Class Library
 RomanNumeralConverter Class
 The RomanNumeralConverter class provides methods for converting integers to Roman numerals (ToRoman) and Roman numerals to integers (ToInteger).
